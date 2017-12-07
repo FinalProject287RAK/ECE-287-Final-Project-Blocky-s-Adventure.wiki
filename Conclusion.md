@@ -1,2 +1,2 @@
 # Conclusion
-Overall this project proved to be a challenge. However, through hard work, collaboration, and dedication we were successfully able to design a game that's both enjoyable to play and has a clear objective while also utilizing our knowledge of VHDL, FSMs, and seven-segment displays.
+Overall this project proved to be a challenge. However, through hard work, collaboration, and dedication we were successfully able to design a game that's both enjoyable to play and has a clear objective while also utilizing our knowledge of VHDL, VGA, FSMs, and seven-segment displays.
