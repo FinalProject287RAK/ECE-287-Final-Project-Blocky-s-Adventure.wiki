@@ -91,6 +91,7 @@
     );
    end component;
 ```
+* Sets VGA_CLK  to 25MHz and creates clock for movement
 ```VHDL
    VGA_CLK <= clk25; --sets VGA_CLK to 25MHz
    Prescaler: process (CLK)
