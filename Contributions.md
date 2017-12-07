@@ -1,5 +1,5 @@
 # Contributions
-
+[Trello Project Board](https://trello.com/b/3qxHKjQ0/platformer)
 ## Ross Cortino
 I started the project by incorporating VGA into our design and making it so we could effectively draw and interface with the monitor. I also created the in-game physics, which included player movement, simulated gravity(and its effect in substances such as water or air), and getting a player to land and stay on a platform (involving multiple and constant checks and calculations of player position on the screen). I created the FSM for changing levels and created the first and game over level for our game. I also developed a lives system and a coin/score counting component, using a 7-digit display to display these numbers. Additionally, I also created an enemy hit system that sensed when a player was hit by an enemy or fire, resulting in loss of "life" and game over. Overall, I developed the project architecture and processes that allowed my teammates to do their respective tasks.
 ## Kevin Doench
