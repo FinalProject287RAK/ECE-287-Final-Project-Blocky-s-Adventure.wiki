@@ -2,8 +2,9 @@
 
 ## Block Diagram
 ![Block Diagram](https://github.com/FinalProject287RAK/ECE-287-Final-Project-Blocky-s-Adventure/blob/master/bdf.png)
+## Pin Assigments
+![Pin Assignments](https://github.com/FinalProject287RAK/ECE-287-Final-Project-Blocky-s-Adventure/blob/master/Pin%20Assignments.png)
 ## Individual parts
-
 ### VGA Component
 * The VGA component houses most of our vhdl for this project because movement, gravity, and obstacles were all related to drawing on the monitor. For VGA to work, the component needed an input clock of 50 MHz, which was slowed down to a 25 MHz clock that was output into the VGA cord as VGA_CLK. HSYNC and VSYNC output to pins of the same. HSYNC synchronized the horizontal video/picture scan line with the drawing that creates it. VSYNC is the same thing but vertical, ensuring that the image scan starts at the top of the screen. The RGB outputs, RGB[2], RGB[1], and RGB[0], output to the Red_7, Green_7, and Blue_7 respectively. Players and game features can be drawn by setting bounds on areas on the monitor using multiple if statements and setting RGB to a binary number that matches the desired color. This made it possible to create the appearance of a block sitting on a platform, by letting a block fall until it "touched" a boundary of a platform and drawing it on top of it. Game physics, movement processes , player/game object image generator, our FSM for levels, and Score component are all housed in the VGA component. The RST input, just resets the entire game to the starting stage.
 * Multiple processes were used to create this game including processes for movement, drawing players, displaying lives, displaying score, detecting block position, and changing levels/states.
